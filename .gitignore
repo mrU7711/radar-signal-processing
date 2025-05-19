@@ -1,0 +1,12 @@
+build/
+*.o
+*.exe
+*.out
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+.idea/
+.vscode/
+*.swp
+output/

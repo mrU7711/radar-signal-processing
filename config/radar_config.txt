@@ -1,0 +1,12 @@
+# Radar Configuration
+# Parameter Value
+carrier_frequency 77e9
+bandwidth 1e9
+chirp_duration 50e-6
+sample_rate 20e6
+num_chirps 128
+num_samples 512
+max_range 200
+cfar_guard_cells 4
+cfar_training_cells 16
+cfar_threshold_factor 4.5
